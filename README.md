@@ -1,40 +1,53 @@
-# Breast Cancer Classification
+# Breast Cancer Classification using Decision Tree and SVM
 
-This project was completed as part of the Data Warehouse and Data Mining (IS322) course at Princess Nourah bint Abdulrahman University.
+## Team Members
+- Rasel Alowais
+- Reema Alduraibi
+- Raghad Albaqami
+- Shaima Sadiq
+- Maya Ali Syoufi
 
-## About
-
-This project compares two machine learning algorithms for breast cancer diagnosis using the Wisconsin Breast Cancer Dataset.
-
-Algorithms used:
-- Decision Tree
-- Support Vector Machine (SVM)
-
-The models were evaluated using:
-- Accuracy
-- Confusion Matrix
-- Classification Report
-
-## Dataset
-
-The project uses the Wisconsin Breast Cancer Dataset provided by scikit-learn.
-
-## Technologies
-
-- Python
-- Jupyter Notebook
-- Scikit-learn
-- Pandas
-- Matplotlib
-
-## Repository Contents
-
-- `breast_cancer.ipynb` — Complete implementation and experiments.
-- `requirements.txt` — Required Python libraries.
+## Overview
+This project implements breast cancer classification using two machine learning algorithms: 
+Decision Tree & Support Vector Machine (SVM).
+The project includes model training, evaluation, visualization, and performance comparison.
 
 
-## Note
-This repository contains work completed as part of a group university project. 
-by: Rasel Alowais, Reema Alduraibi, Raghad Albaqami, Shaima Sadiq & Maya Ali Syoufi. 
+## Features
+- Load and inspect the dataset
+- Train/Test split (70/30)
+- Decision Tree model
+- SVM model with feature scaling
+- Confusion matrix visualization
+- ROC AUC score calculation
+- Model improvement:
+  - Decision Tree pruning (`max_depth`)
+  - SVM kernel modification (`linear`)
 
-This repository is intended to showcase my implementation and learning experience.
+
+## Project Structure
+- Load dataset  
+- Preprocess data  
+- Train models  
+- Evaluate performance  
+- Visualize confusion matrices  
+- Compare accuracy and ROC AUC  
+- Apply model improvements
+
+## Results Summary
+The Decision Tree model achieved an accuracy of approximately 0.93.  
+The SVM model with the default RBF kernel achieved an accuracy of approximately 0.97.  
+The SVM model with a linear kernel achieved an accuracy of approximately 0.96.
+
+## Technologies Used
+- Python  
+- Pandas  
+- Matplotlib  
+- Scikit-learn  
+
+## How to Run
+Install dependencies:
+```bash
+pip install pandas matplotlib scikit-learn
+
+## Dataset This project uses the **Breast Cancer Wisconsin Diagnostic Dataset** available through the `scikit-learn` library.
