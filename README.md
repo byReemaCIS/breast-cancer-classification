@@ -45,9 +45,10 @@ The SVM model with a linear kernel achieved an accuracy of approximately 0.96.
 - Matplotlib  
 - Scikit-learn  
 
+## Dataset
+This project uses the **Breast Cancer Wisconsin Diagnostic Dataset** available through the `scikit-learn` library.
+
 ## How to Run
 Install dependencies:
 ```bash
 pip install pandas matplotlib scikit-learn
-
-## Dataset This project uses the **Breast Cancer Wisconsin Diagnostic Dataset** available through the `scikit-learn` library.
